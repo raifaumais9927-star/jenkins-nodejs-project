@@ -1,0 +1,12 @@
+
+{
+  "name": "jenkins-nodejs-project",
+  "version": "1.0.0",
+  "description": "Node.js application for Jenkins CI/CD practice",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test server.test.js"
+  }
+}
+
